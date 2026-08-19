@@ -6,7 +6,7 @@ ROQIS is a systems analysis and design capstone project for a drive-thru technol
 
 A web-based visual prototype was created in Wix to demonstrate the proposed user interface and workflow.
 
-**Live Prototype:** https://ferminalejandro1.wixsite.com/roqis
+**Live Prototype:** https://roqisproject.wixsite.com/roqis
 
 The prototype represents the system design and user experience rather than a production deployment.
 
